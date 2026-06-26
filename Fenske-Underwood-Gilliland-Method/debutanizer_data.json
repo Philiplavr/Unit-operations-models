@@ -1,0 +1,26 @@
+{
+  "column": "Debutanizer",
+  "operating_conditions": {
+    "F_kmol_per_h": 500,
+    "T_distillate_C": 49,
+    "pressure_drop_pct": 10
+  },
+  "feed": {
+    "components": ["iC4", "nC4", "iC5", "nC5", "nC6", "nC7", "nC8", "nC9"],
+    "zF_mol_pct":  [1.4,  51.0,  4.2,  1.8,  2.6,  4.4, 31.0,  3.6]
+  },
+  "specifications": {
+    "distillate": {
+      "iC4": {"type": "all_to_distillate",     "value": 1.00},
+      "nC4": {"type": "recovery_in_distillate", "value": 0.99},
+      "iC5": {"type": "recovery_in_distillate", "value": 0.67}
+    },
+    "bottoms": {
+      "nC5": {"type": "recovery_in_bottoms", "value": 0.95},
+      "nC6": {"type": "all_to_bottoms",      "value": 1.00},
+      "nC7": {"type": "all_to_bottoms",      "value": 1.00},
+      "nC8": {"type": "all_to_bottoms",      "value": 1.00},
+      "nC9": {"type": "all_to_bottoms",      "value": 1.00}
+    }
+  }
+}
